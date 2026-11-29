@@ -1,0 +1,48 @@
+{
+  "mod_id": "server_rankings",
+  "version": "1.2.0",
+  "minecraft": "1.20.1",
+  "forge": "47.4.10",
+  "runtime_path": "data/mods/server-rankings-1.2.0.jar",
+  "sha256": "c5867852faf2cc3465dccd3808680ef0666bc29596fc21b6ec0943bf6d9c23eb",
+  "source_path": "server-mods/server-rankings",
+  "installed_date_jst": "2026-11-12",
+  "backup_path": "backups/death-rankings-20261112-Sntrs6",
+  "sidebar_objectives": [
+    "srv_mob",
+    "srv_mine",
+    "srv_dist",
+    "srv_deaths"
+  ],
+  "client_install_required": false,
+  "rotation_ticks": 600,
+  "stats_update_ticks": 20,
+  "mining_update_ticks": 100,
+  "previous_verification": {
+    "unit_tests_passed": 6,
+    "local_forge_start_passed": true,
+    "client_tab_confirmed": false,
+    "production_forge_start_passed": true,
+    "previous_mod_jars_unchanged": 72,
+    "backup_checksums_verified": true,
+    "existing_client_login_succeeded": true,
+    "tab_update_packets_sent": true,
+    "observed_tps": 20.0,
+    "observed_mspt": 45.42,
+    "forge_overall_mspt_nearby": 44.032,
+    "observed_feature_average_ms": 0.693
+  },
+  "tab_metrics": {
+    "position": "header",
+    "color": "gray",
+    "update_ticks": 20,
+    "tps_window_ticks": 100,
+    "mspt_window_ticks": 100,
+    "preserves_existing_forge_header_footer": true
+  },
+  "verification": {
+    "unit_tests_passed": 6,
+    "production_forge_start_passed": true,
+    "historical_deaths_matched": 5
+  }
+}

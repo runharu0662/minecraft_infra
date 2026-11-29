@@ -1,0 +1,7 @@
+# VPS override. Merge with compose.yaml + compose.prod.yaml.
+# Bind RCON ONLY to the VPS Tailscale IPv4; verify tailscale ip -4 before use.
+services:
+  minecraft:
+    ports: !override
+      - "25565:25565"
+      - "${TAILSCALE_IP:?Set the destination Tailscale IPv4}:25575:25575"

@@ -1,0 +1,294 @@
+[
+  {
+    "name": "Apotheosis-1.20.1-7.4.8.jar",
+    "sha256": "5ed8c17cf62837bb649d1054e3e4fe93c4d9bdec98fe9f332e2637a260da30da"
+  },
+  {
+    "name": "ApothicAttributes-1.20.1-1.3.7.jar",
+    "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a"
+  },
+  {
+    "name": "Applied-Mekanistics-1.4.3.jar",
+    "sha256": "e1aafd9c2ae1cab7bb6905ec61718aed41b9f07c05148c9a033e4bb886173d2c"
+  },
+  {
+    "name": "Atlas Lib-1.20.1-1.1.12.jar",
+    "sha256": "8cc9b5b46e65affed0c38aa54da6870ec4e820364c654c4dd2bb70a94ba39c50"
+  },
+  {
+    "name": "AttributeFix-Forge-1.20.1-21.0.5.jar",
+    "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11"
+  },
+  {
+    "name": "BrandonsCore-1.20.1-3.2.1.302-universal.jar",
+    "sha256": "79eb172fea57b1fa6424fda1c773aefb13c4e11277b810bb4c7577ed8c5f8ca6"
+  },
+  {
+    "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+    "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a"
+  },
+  {
+    "name": "CodeChickenLib-1.20.1-4.4.0.528-universal.jar",
+    "sha256": "754240e1cd05caaf511a808ddf6fc74ece68a8fca7d94548d9ac967287f7960d"
+  },
+  {
+    "name": "DungeonsArise-1.20.x-2.1.58-release.jar",
+    "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90"
+  },
+  {
+    "name": "DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar",
+    "sha256": "4d8b2ee057d08cf13be96d05a08fc933e835d6c36395c692662871d4a1319be2"
+  },
+  {
+    "name": "EndingLibrary-1.20.1-2.1.19fix-all.jar",
+    "sha256": "0e29af51dabd4e0ea8a315c1886e61f3abee62045f196eb6913d7f4dba6cdc34"
+  },
+  {
+    "name": "EnigmaticLegacy-2.30.1.jar",
+    "sha256": "cf8488350ccb03fdc5e1f3508a30137234b6dc85ea258b9ee37ceaa485f34024"
+  },
+  {
+    "name": "EpicSiegeMod-14.171.jar",
+    "sha256": "09719deb1d32880c188348442aa975d4a0d932f5a26a6de3737e0f2dadbf997a"
+  },
+  {
+    "name": "FarmersDelight-1.20.1-1.3.4.jar",
+    "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce"
+  },
+  {
+    "name": "FastFurnace-1.20.1-8.0.2.jar",
+    "sha256": "970c11c090e7a364e2e006aabb5e573f79901e710e97195334ee5802317776e8"
+  },
+  {
+    "name": "FastSuite-1.20.1-5.1.2.jar",
+    "sha256": "5e05cb3ce05785a0061a41b7a83443074a6c26dd7d9db75c453fa2487481d54e"
+  },
+  {
+    "name": "FastWorkbench-1.20.1-8.0.4.jar",
+    "sha256": "86d20c6879bf86ef76b3fd94998d3e5c3327acb5d5324b6eb0b5348354766620"
+  },
+  {
+    "name": "Jade-1.20.1-Forge-11.13.3.jar",
+    "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4"
+  },
+  {
+    "name": "Mekanism-1.20.1-10.4.16.80.jar",
+    "sha256": "3b0d191fa4a45e662f9725991d76a30192f30186abb2ba694b873b5f7b9358d2"
+  },
+  {
+    "name": "MekanismGenerators-1.20.1-10.4.16.80.jar",
+    "sha256": "be2d5b8553f8638cfabf491002f95cef6acef210f627addb391f5af713502512"
+  },
+  {
+    "name": "OctoLib-FORGE-0.5.0.1+1.20.1.jar",
+    "sha256": "5bb146c691f2c5054752f006a61aab6335ecb1cd9718a9643733de5367971047"
+  },
+  {
+    "name": "PassiveSkillTree-1.20.1-BETA-0.7.6e-all.jar",
+    "sha256": "dc16e0695711d098d8b80addf7220ed46c5526a429efbcbcc12f1b739c8446e6"
+  },
+  {
+    "name": "Patchouli-1.20.1-85-FORGE.jar",
+    "sha256": "05f7b5d52f6b8f0fd7f8b4822fa07a192d1394d83a264309c9d221d6d4fd21c5"
+  },
+  {
+    "name": "Placebo-1.20.1-8.6.3.jar",
+    "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571"
+  },
+  {
+    "name": "The_Undergarden-1.20.1-0.8.14.jar",
+    "sha256": "43029e388ab455f8c9bcfc8653b9a57a3eb1ff6b435cf6e58722d2d4c50d2444"
+  },
+  {
+    "name": "Voidscape-1.20.1-1.5.389.jar",
+    "sha256": "c3eb2cc621c035460652f71ecaa80f54db1bc69f8440538f904baf46a96411a8"
+  },
+  {
+    "name": "[1.20.1] SecurityCraft v1.10.2.1.jar",
+    "sha256": "f7c637b291cccd2c4a4f94048a6d08a48065c0618fec03043d6f9e15af27948a"
+  },
+  {
+    "name": "aether-1.20.1-1.5.2-neoforge.jar",
+    "sha256": "5cb64ab1f27e78e8338fe67f9c766578904aad9bc1f8bcc90f306ea52aea3fc5"
+  },
+  {
+    "name": "alltheleaks-1.1.4+1.20.1-forge.jar",
+    "sha256": "fb72063a7d17df97740d24355444ef2f95eab97728e1256c639bb432c61b7716"
+  },
+  {
+    "name": "appleskin-forge-mc1.20.1-2.5.1.jar",
+    "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426"
+  },
+  {
+    "name": "appliedenergistics2-forge-15.4.11.jar",
+    "sha256": "f2ff9ee5122b037d4e93537425ab9fbe49860fc9c3977db13b20a50ca7d30f9e"
+  },
+  {
+    "name": "architectury-9.2.14-forge.jar",
+    "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
+  },
+  {
+    "name": "artifacts-forge-9.5.19.jar",
+    "sha256": "f1e4dc786866b6e4f2a48142f2acf63bb9bee54ac2f31621ad5d8f18ab54c7b0"
+  },
+  {
+    "name": "awesomedungeon-forge-1.20.1-3.2.0.jar",
+    "sha256": "7d1504713f1623e75d01d4d986b1b4bcafc4bfd69ab20bf4ae625f8c4da851bd"
+  },
+  {
+    "name": "awesomedungeonend-forge-1.20.1-3.1.1.jar",
+    "sha256": "19782a1c66315873a730a9781259b53a54d937b40197805740563e435ffb48aa"
+  },
+  {
+    "name": "awesomedungeonnether-forge-1.20.1-3.1.1.jar",
+    "sha256": "588f68402bee25f2a0a46783951e8500eff008b40e479f9dab976b48f9aa94c5"
+  },
+  {
+    "name": "awesomedungeonocean-forge-1.20.1-3.3.0.jar",
+    "sha256": "f437f04d564660f6efc5b35e1b8562fcf2a43dbf144692e0c665517eb2f18fe5"
+  },
+  {
+    "name": "blue_skies-1.20.1-1.3.31.jar",
+    "sha256": "dda5351a7d75f8074e9878912140fd5ab2fe4e74d7678d4f9c52c0b86bce9748"
+  },
+  {
+    "name": "caelus-forge-3.2.0+1.20.1.jar",
+    "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
+  },
+  {
+    "name": "cloth-config-11.1.136-forge.jar",
+    "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2"
+  },
+  {
+    "name": "curios-forge-5.14.1+1.20.1.jar",
+    "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
+  },
+  {
+    "name": "deeperdarker-forge-1.20.1-1.3.3.jar",
+    "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455"
+  },
+  {
+    "name": "endrem_forge-5.3.3-R-1.20.1.jar",
+    "sha256": "19295ca4a798f2e813f359fa376f586bc57fadacd78b7e32440257f9f8bf2557"
+  },
+  {
+    "name": "exdeorum-1.53.jar",
+    "sha256": "e367e2fab21104d7b990be76142c98281612b03f24dbc8ee1f3e52b4401f4cee"
+  },
+  {
+    "name": "fantasy_ending-1.20.1-2.7.20-all.jar",
+    "sha256": "e32fd4ba2e48fcf2c84f71aa07155c63d6bfa2178bb840899307da0da5e5d141"
+  },
+  {
+    "name": "ferritecore-6.0.1-forge.jar",
+    "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+  },
+  {
+    "name": "geckolib-forge-1.20.1-4.8.4.jar",
+    "sha256": "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+  },
+  {
+    "name": "guideme-20.1.15.jar",
+    "sha256": "cf8052ab3da121012efc59a20e731c24bfe7488dfa556c9b88809f42dea3b24a"
+  },
+  {
+    "name": "insanelib-1.23.4.6.jar",
+    "sha256": "cadc3902d8bb6d454f6b5039381da3995220640a1945b65400a2a16f4052a318"
+  },
+  {
+    "name": "irons_lib-1.20.1-2.3.0.jar",
+    "sha256": "85f606530258f7a37b73f6138da0aeb512f3aa9fe7b5253fb15b0b670fa1862f"
+  },
+  {
+    "name": "irons_spellbooks-1.20.1-3.16.3.jar",
+    "sha256": "54b5aaa52887c38f570fbd820288171234d8541c17a5e953f9271189fdd480fb"
+  },
+  {
+    "name": "jei-1.20.1-forge-15.74.0.229.jar",
+    "sha256": "30ef5c374dd23e3a7e7472b41b7479e673ab27d89fd5269a6cc6f7aeb563836a"
+  },
+  {
+    "name": "kotlinforforge-4.12.0-all.jar",
+    "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
+  },
+  {
+    "name": "libraryferret-forge-1.20.1-4.0.0.jar",
+    "sha256": "355f5000b56d6f355338bd494fcdb822f36e29cf9e3c27ebcc7720402a804510"
+  },
+  {
+    "name": "majrusz-library-forge-1.20.1-7.0.8.jar",
+    "sha256": "4d58fc2db26343d6b163dbb8f8c98e554ada6fffb634b9896c2d274629090548"
+  },
+  {
+    "name": "majruszs-difficulty-forge-1.20.1-1.9.10.jar",
+    "sha256": "3a47dee789e49050e2819e1c173c7fc4d8020a8604e7ed9afb4017a941ba86f3"
+  },
+  {
+    "name": "mezz_config-1.20.1-forge-0.6.9.jar",
+    "sha256": "556460469e7561158676d9fa361dcc78be26d93dd422a3033dfa028739ec0b71"
+  },
+  {
+    "name": "modernfix-forge-5.27.91+mc1.20.1.jar",
+    "sha256": "b42fe87fd5ffa46f7db56c6cee01b08dea362baf4cc56a70db40d928773b5000"
+  },
+  {
+    "name": "nether_remastered-2.6-forge-1.20.1.jar",
+    "sha256": "3d02aeb0cf1ceebf1be6b20627c386c62bee2d83351fc274331749e228d2ac53"
+  },
+  {
+    "name": "nophantoms-0.1.jar",
+    "sha256": "02b5a335da713fe392ecbf1ac2f83417ad37f56b60b6ab86e78bde300f2237d3"
+  },
+  {
+    "name": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+    "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+  },
+  {
+    "name": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+    "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691"
+  },
+  {
+    "name": "polymorph-forge-0.49.11+1.20.1.jar",
+    "sha256": "cb633f3a3220ccfd00efbb57fb37bf7be44b5266195103af26add462fa71d86a"
+  },
+  {
+    "name": "rarcompat-1.20.1-0.5.jar",
+    "sha256": "2de2a9cfd21edf676072ca7432ff9acdd28f8e077fcac90a46d3dea8f82bf9f1"
+  },
+  {
+    "name": "relics-1.20.1-0.8.0.13.jar",
+    "sha256": "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f"
+  },
+  {
+    "name": "server-rankings-1.2.0.jar",
+    "sha256": "c5867852faf2cc3465dccd3808680ef0666bc29596fc21b6ec0943bf6d9c23eb"
+  },
+  {
+    "name": "solcarrot-1.20.1-1.15.1.jar",
+    "sha256": "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679"
+  },
+  {
+    "name": "sophisticatedbackpacks-1.20.1-3.26.15.2228.jar",
+    "sha256": "454733421e8d57ce6f16dae6317c8e25135cb36f26c9ba1b6f6f21bb6ca7b276"
+  },
+  {
+    "name": "sophisticatedcore-1.20.1-1.5.16.2433.jar",
+    "sha256": "aa54a9a20915d961eef2714e7c4e425aeea8527001a98f3e23e79d6fbbb38588"
+  },
+  {
+    "name": "spark-1.10.53-forge.jar",
+    "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"
+  },
+  {
+    "name": "structure_gel-1.20.1-2.16.2.jar",
+    "sha256": "1584a5aed31c0f63e53c29d53cf4e069cdabf358e785240cc500702dc5918e3e"
+  },
+  {
+    "name": "tacz-1.20.1-1.1.8-hotfix2.jar",
+    "sha256": "2cbb89f44333d2eb4e825d86d789ff119b272ff75184390b55bafd4f0e7f10c2"
+  },
+  {
+    "name": "tacz_turrets-forge-3.0.1-1.20.1.jar",
+    "sha256": "35026e8d1246573959e2d1d4c1c885a2a1b0451da327a2f0d69a4f89cdf11730"
+  }
+]

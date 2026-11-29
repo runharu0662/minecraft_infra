@@ -1,0 +1,21 @@
+{
+  "captured_date_jst": "2026-11-29",
+  "server_properties": {
+    "allow-flight": "true",
+    "difficulty": "easy",
+    "enable-rcon": "true",
+    "enforce-whitelist": "true",
+    "gamemode": "survival",
+    "hardcore": "false",
+    "level-name": "imported-world",
+    "max-players": "5",
+    "online-mode": "true",
+    "pvp": "true",
+    "rcon.port": "25575",
+    "server-port": "25565",
+    "simulation-distance": "6",
+    "spawn-protection": "16",
+    "view-distance": "10",
+    "white-list": "true"
+  }
+}

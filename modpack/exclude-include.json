@@ -1,5 +1,8 @@
 {
-  "globalExcludes": ["embeddium"],
+  "globalExcludes": [
+    "embeddium",
+    "485779"
+  ],
   "globalForceIncludes": [],
   "modpacks": {}
 }

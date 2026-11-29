@@ -1,0 +1,14 @@
+services:
+  minecraft:
+    volumes: !override
+      - ./test-data:/data
+      - ./scripts/require-world.sh:/migration/require-world.sh:ro
+      - ./modpack/server/pack.env:/migration/pack.env:ro
+      - ./modpack/exclude-include.json:/migration/exclude-include.json:ro
+      - ./staging/server-all-mods/server-pack.zip:/modpack/server-pack.zip:ro
+      - ./staging/server-all-mods/downloads:/downloads:ro
+    ports: !override []
+    stop_grace_period: 4m
+    environment:
+      MODPACK_VERIFIED_SHA256: "da68688457a57f3db5691a95109286ea5fdba5b36d70c296b93e595cb513090c"
+      STOP_DURATION: "180"

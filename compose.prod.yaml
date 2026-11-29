@@ -1,0 +1,8 @@
+services:
+  minecraft:
+    stop_grace_period: 4m
+    environment:
+      STOP_DURATION: "180"
+      RCON_PASSWORD_FILE: /run/secrets/rcon_password
+    volumes:
+      - ./secrets/rcon_password:/run/secrets/rcon_password:ro

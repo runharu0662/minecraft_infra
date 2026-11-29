@@ -22,6 +22,11 @@ id_ed25519*
 /secrets/
 /downloads/
 /crash-reports/
+/test-data/
+/crash-latest.txt
+/dist/
+/releases/
+/integration-private/
 __pycache__/
 *.pyc
 
