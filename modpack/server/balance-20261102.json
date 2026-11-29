@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "majrusz": {
+    "health_bonus": {
+      "__default": 1,
+      "expert": 2,
+      "master": 3
+    },
+    "damage_bonus": {
+      "__default": 0.35,
+      "expert": 0.6,
+      "master": 1
+    }
+  },
+  "apotheosis": {
+    "Boss Spawn Cooldown": 2400,
+    "Boss Auto-Aggro": true,
+    "Gem Boss Bonus": 0.15,
+    "overworld_chance": 0.035,
+    "nether_chance": 0.04,
+    "end_chance": 0.035
+  }
+}
